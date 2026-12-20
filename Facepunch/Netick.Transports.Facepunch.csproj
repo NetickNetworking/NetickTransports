@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Steam transport over Facepunch.Steamworks for standalone C# / Netick SDK projects.
+       In Unity, the package compiles from source through its .asmdef files instead. -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>Netick.Transports.Facepunch</AssemblyName>
+    <RootNamespace>Netick.Transports.Facepunch</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <NetickProject Condition="'$(NetickProject)' == ''">..\..\NetickSDK\csharp\Netick\Netick.csproj</NetickProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Runtime\Unity\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="$(NetickProject)" />
+    <PackageReference Include="Facepunch.Steamworks" Version="2.3.3" />
+  </ItemGroup>
+
+</Project>

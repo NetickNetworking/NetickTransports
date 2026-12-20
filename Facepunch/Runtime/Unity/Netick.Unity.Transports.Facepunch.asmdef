@@ -1,0 +1,14 @@
+{
+    "name": "Netick.Unity.Transports.Facepunch",
+    "rootNamespace": "Netick.Unity",
+    "references": ["Netick", "Netick.Unity", "Netick.Transports.Facepunch"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

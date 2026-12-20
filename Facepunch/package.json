@@ -1,0 +1,22 @@
+{
+  "name": "com.karrar.netick.transports.facepunch",
+  "version": "0.5.1",
+  "displayName": "Netick Facepunch Steam Transport",
+  "description": "Steam networking transport for Netick 3 over Facepunch.Steamworks: Steam relay networking, Steam lobbies, peer-to-peer mesh, and automatic host migration.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.karrar.netick.gameobjects": "0.5.1"
+  },
+  "keywords": [
+    "networking",
+    "multiplayer",
+    "netcode",
+    "steam",
+    "facepunch",
+    "transport"
+  ],
+  "author": {
+    "name": "Karrar",
+    "url": "https://www.netick.net"
+  }
+}
